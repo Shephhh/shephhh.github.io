@@ -1,0 +1,3 @@
+const form=document.querySelector('#planner'),gold=form.querySelector('input'),target=form.querySelector('select'),result=form.querySelector('output');
+function update(){const d=gold.valueAsNumber-Number(target.value);result.textContent=!gold.validity.valid||!Number.isFinite(d)?'Enter a whole number of gold coins.':d<0?(-d).toLocaleString('en-US')+' more gold needed':d.toLocaleString('en-US')+' gold left after purchase'}
+form.oninput=update;form.onsubmit=e=>{e.preventDefault();update()};update();
