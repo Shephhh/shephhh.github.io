@@ -18,7 +18,7 @@ nav a:hover{text-decoration:underline}
 nav [aria-current]{background:var(--go);color:#111;box-shadow:4px 0 var(--go),-4px 0 var(--go)}
 .logo,h1,h2,h3{font:400 1em/1.01 RussoOne,Impact,sans-serif;letter-spacing:-.025em;text-transform:uppercase;margin:0}
 .logo{font-size:22px;gap:5px;white-space:nowrap}
-.logo img{width:40px;height:40px;border-radius:50%;margin-right:5px}
+.logo img{width:40px;height:40px;border:1px solid #141414;border-radius:8px;margin-right:5px}
 .cta{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--go);color:#111;border:var(--rule);border-radius:6px;padding:10px 19px;line-height:1.2;white-space:nowrap;font-size:16px;font-weight:800;transition:transform .12s,box-shadow .12s}
 .cta:before{content:'';border-left:10px solid;border-top:6px solid transparent;border-bottom:6px solid transparent}
 main{padding:52px 0 86px}
