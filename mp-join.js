@@ -7,7 +7,7 @@
   const statusOut = document.querySelector('#mp-status-out');
   const formLive = document.querySelector('#mp-form-live');
 
-  const HEALTH_URL = 'https://elemental-run-mp.onrender.com/healthz';
+  const HEALTH_URL = 'https://elemental-run-eu.onrender.com/healthz';
   const TIMEOUT_MS = 10000;
   const PLAY_URL = '/elemental-run-browser-v1.3/play.html?room=';
   const ROOM_PATTERN = /^[A-Z0-9]{4,8}$/;

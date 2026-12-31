@@ -17,7 +17,7 @@
     try { sessionStorage.setItem(KEY, '1'); } catch (_) {}
     for (let i = 0; i < EVENTS.length; i++) document.removeEventListener(EVENTS[i], warm, OPTS);
     try {
-      fetch('https://elemental-run-mp.onrender.com/healthz', { mode: 'no-cors', priority: 'low', cache: 'no-store' }).catch(function () {});
+      fetch('https://elemental-run-eu.onrender.com/healthz', { mode: 'no-cors', priority: 'low', cache: 'no-store' }).catch(function () {});
     } catch (_) {}
   }
   for (let i = 0; i < EVENTS.length; i++) document.addEventListener(EVENTS[i], warm, OPTS);
